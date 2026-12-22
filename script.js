@@ -16,6 +16,7 @@ const count = document.getElementById("count");
 const hint = document.getElementById("hint");
 const hangButton = document.getElementById("hangButton");
 const cancelButton = document.getElementById("cancelButton");
+const header = document.getElementById("header")
 
 const writeBox = document.getElementById("writeBox");
 const form = document.getElementById("form");
@@ -117,3 +118,7 @@ formCancel.addEventListener("click", function () {
 closeButton.addEventListener("click", function () {
     readBox.close();
 });
+
+const headerMessages = ["Merry Christmas!", "Happy Holidays!", "Send me a message!", "Leave a note!", "Season's greetings!", "Spread some cheer!"]
+headerMessage = headerMessages[Math.floor(Math.random() * headerMessages.length)]
+header.textContent = headerMessage
