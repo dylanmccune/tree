@@ -38,15 +38,21 @@ body {
 button {
     color: inherit;
     background: #152e4e;
-    border: none;
+    border: 1px solid black;
     padding: 10px;
     border-radius: 10px;
+    transition: linear .05s;
+}
+
+button:hover {
+    transform: scale(110%);
 }
 
 .gift {
     position: absolute;
     width: 10%;
     transform: translate(-50%, -50%);
+    transition: linear 0.1s;
 }
 
 .gift:hover {
@@ -59,8 +65,12 @@ button {
 
 #picker {
     display: flex;
+    flex-direction: row !important;
     flex-wrap: wrap;
+    justify-content: center;
     gap: 8px;
+    width: 100%;
+    
 }
 
 #picker input {
@@ -81,4 +91,26 @@ button {
 #picker input:checked+img {
     border-color: green;
     background: #e5f3e9;
+}
+#writeBox {
+    border-radius: 10px;
+}
+#writeBox form {
+    display: flex;
+    flex-direction: column;
+}
+
+#writeBox > form > div {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+}
+
+#writeBox button {
+    color: white;
+    margin: 4px;
+}
+
+#writeBox button:hover {
+    transform: scale(101%);
 }
